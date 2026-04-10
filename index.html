@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Water Gun Game</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="main-title">Snake 🐍 Water 💧 Gun 🔫</h1>
+
+<div class="container">
+    <div class="buttons">
+        <button class="snake" onclick="play('s')">Snake</button>
+        <button class="water" onclick="play('w')">Water</button>
+        <button class="gun" onclick="play('g')">Gun</button>
+        
+        <button onclick="resetGame()">Reset</button>
+    </div>
+
+    <div class="choices" id="choices"></div>
+    <div class="result" id="result"></div>
+</div>
+<br
+<div class="container">
+    <h2>Rules:</h2>
+    <ul>
+        <li>Snake drinks Water 🐍💧</li>
+        <li>Gun shoots Snake 🔫🐍</li>
+        <li>Water douses Gun 💧🔫</li>
+    </ul>
+</div>
+<br
+ <div class="container">
+    <h2>How to Play:</h2>
+    <p>Click on one of the buttons (Snake, Water, or Gun) to make your choice. The computer will randomly select its choice, and the result will be displayed below.</p>
+</div>
+<br>
+<div class="container">
+  <p id="score">You: 0 | Computer: 0</p>
+</div>
+
+
+<!-- Link JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

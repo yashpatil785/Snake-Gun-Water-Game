@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #0f172a;
+    color: white;
+}
+
+.main-title {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.container {
+    text-align: center;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+button {
+    flex: 1;
+    margin: 5px;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.snake { background: #22c55e; }
+.water { background: #3b82f6; }
+.gun { background: #ef4444; }
+
+.result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.choices {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+@media (max-width: 500px) {
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
